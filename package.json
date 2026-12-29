@@ -1,0 +1,15 @@
+{
+  "name": "design-to-coreldraw",
+  "version": "0.1.0",
+  "description": "Turn an SVG or JSON layout into a CorelDRAW macro that rebuilds the design with editable text",
+  "main": "src/design-to-coreldraw.js",
+  "bin": { "design-to-coreldraw": "bin/cli.js" },
+  "files": ["src", "bin", "index.html"],
+  "scripts": { "build": "node scripts/build.js", "test": "node --test" },
+  "keywords": ["coreldraw", "vba", "svg", "macro", "print", "design"],
+  "engines": { "node": ">=18" },
+  "author": "James Paul, Top Notch Creator (https://www.topnotchcreator.com)",
+  "homepage": "https://github.com/topnotchcreator-hash/design-to-coreldraw",
+  "repository": { "type": "git", "url": "git+https://github.com/topnotchcreator-hash/design-to-coreldraw.git" },
+  "license": "MIT"
+}

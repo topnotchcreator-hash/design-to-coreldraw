@@ -1,0 +1,8 @@
+{
+  "page": { "width": 90, "height": 55, "unit": "mm" },
+  "items": [
+    { "type": "rect", "name": "Background", "x": 0, "y": 0, "w": 90, "h": 55, "fill": { "cmyk": [90, 50, 70, 45] } },
+    { "type": "text", "name": "Name", "x": 8, "y": 24, "w": 74, "h": 9, "text": "Ada Example", "font": "Arial", "size": 18, "weight": 700, "color": "#FFFFFF" },
+    { "type": "text", "name": "Contact", "x": 8, "y": 34, "w": 74, "h": 14, "text": "Studio manager\nhello@example.com", "font": "Arial", "size": 9, "lineHeight": 1.4, "color": { "cmyk": [5, 8, 15, 0] } }
+  ]
+}

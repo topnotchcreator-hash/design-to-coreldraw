@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148mm" height="210mm" viewBox="0 0 1480 2100" font-family="Arial">
+  <rect id="Background" width="1480" height="2100" fill="#F4EBDD"/>
+  <path id="Hill" d="M0 1330C330 1190 620 1250 860 1360S1290 1470 1480 1310V2100H0Z" fill="#17443B"/>
+  <circle id="Sun" cx="1130" cy="1010" r="205" fill="#E2602C"/>
+  <g id="Cup" transform="translate(940 1010)">
+    <path id="Cup body" d="M0 0H330V130A130 130 0 0 1 200 260H130A130 130 0 0 1 0 130Z" fill="#FFFFFF"/>
+    <path id="Cup handle" d="M330 45h28a62 62 0 0 1 0 124h-34" fill="none" stroke="#FFFFFF" stroke-width="26"/>
+    <rect id="Saucer" x="-50" y="282" width="430" height="24" rx="12" fill="#FFFFFF"/>
+  </g>
+  <circle id="Logo mark" cx="148" cy="150" r="28" fill="#E2602C"/>
+  <text id="Logo name" x="196" y="164" font-size="42" font-weight="700" fill="#17443B">Harmattan Coffee</text>
+  <text id="Headline" x="120" y="500" font-size="188" font-weight="700" fill="#17443B">
+    <tspan x="120">Slow</tspan><tspan x="120" dy="184">mornings.</tspan>
+  </text>
+  <text id="Intro" x="120" y="810" font-size="44" fill="#3B3B36">
+    <tspan x="120">Fresh coffee and warm bread,</tspan><tspan x="120" dy="62">served from 7am until</tspan><tspan x="120" dy="62">the last loaf is gone.</tspan>
+  </text>
+  <text id="Offer" x="120" y="1590" font-size="96" font-weight="700" fill="#FFFFFF">Any cup for ₦1,500</text>
+  <text id="Details" x="120" y="1690" font-size="42" fill="#F4EBDD">
+    <tspan x="120">Saturday and Sunday only. Bring this flyer and your</tspan><tspan x="120" dy="60">second cup is free. One flyer per person.</tspan>
+  </text>
+  <line id="Rule" x1="120" y1="1850" x2="1360" y2="1850" stroke="#E2602C" stroke-width="6"/>
+  <text id="Address" x="120" y="1940" font-size="38" fill="#FFFFFF">12 Example Street, Abuja</text>
+  <text id="Phone" x="1360" y="1940" font-size="38" font-weight="700" text-anchor="end" fill="#FFFFFF">0800 000 0000</text>
+</svg>
