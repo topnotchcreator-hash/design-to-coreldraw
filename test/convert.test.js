@@ -78,3 +78,10 @@ test('problems are reported in plain words', () => {
   assert.throws(() => convert('hello'), /not an SVG/);
   assert.throws(() => convert(''), /empty/);
 });
+
+test('every macro credits its maker without adding anything to the design', () => {
+  const r = convert(sample);
+  assert.match(r.vba, /James Paul from Top Notch Creator/);
+  assert.match(r.vba, /www\.topnotchcreator\.com/);
+  assert.ok(!r.layout.items.some((i) => /topnotch/i.test(i.text || '')));
+});

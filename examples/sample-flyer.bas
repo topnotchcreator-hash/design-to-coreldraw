@@ -1,5 +1,8 @@
 Attribute VB_Name = "DesignToCorel"
-' Made with Design to CorelDRAW (MIT License)
+' Made with Design to CorelDRAW, a free tool by James Paul from Top Notch Creator
+' https://www.topnotchcreator.com
+' https://github.com/topnotchcreator-hash/design-to-coreldraw
+' This credit is only in the macro. Nothing is added to your design.
 ' How to use: in CorelDRAW press Alt+F11, choose File > Import File, pick this file,
 ' click inside the Sub BuildDesign below, then press F5.
 ' It opens a NEW document. It does not change any file you already have open.
@@ -22,7 +25,7 @@ Public Sub BuildDesign()
     DC_Part1
     doc.ClearSelection
     If problems = "" Then
-        MsgBox "Design ready. Click any text with the Text tool to edit it.", vbInformation, "Design to CorelDRAW"
+        MsgBox "Design ready. Click any text with the Text tool to edit it." & vbCr & vbCr & "Free tool by Top Notch Creator, www.topnotchcreator.com", vbInformation, "Design to CorelDRAW"
     Else
         MsgBox "Design ready, but please check:" & vbCr & problems, vbExclamation, "Design to CorelDRAW"
     End If

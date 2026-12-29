@@ -1,6 +1,6 @@
 {
   "name": "design-to-coreldraw",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Turn an SVG or JSON layout into a CorelDRAW macro that rebuilds the design with editable text",
   "main": "src/design-to-coreldraw.js",
   "bin": { "design-to-coreldraw": "bin/cli.js" },
